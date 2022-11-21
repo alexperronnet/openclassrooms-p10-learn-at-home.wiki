@@ -27,7 +27,7 @@ Learn@Home est une association qui met en relation des enfants en difficulté sc
   * [Dashboard](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-dashboard)
   * [Paramètres](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-param%C3%A8tres)
   * [Taches](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-t%C3%A2ches)
-  * [Événements](NEEDFIX)
+  * [Événements](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-%C3%A9v%C3%A9nements)
   * [Messagerie](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-messagerie)
   * [Politique de confidentialité](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-politique-de-confidentialit%C3%A9)
   * [Conditions d'utilisation](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-condition-d'utilisation)
