@@ -23,7 +23,6 @@ Learn@Home est une association qui met en relation des enfants en difficulté sc
   * [Accueil](NEEDFIX)
   * [Connection](NEEDFIX)
   * [Création de compte](NEEDFIX)
-  * [Changement de mot de passe](NEEDFIX)
   * [Récupération de mot de passe](NEEDFIX)
   * [Dashboard](NEEDFIX)
   * [Paramètres](NEEDFIX)
