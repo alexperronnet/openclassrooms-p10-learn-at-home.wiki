@@ -20,19 +20,14 @@ Learn@Home est une association qui met en relation des enfants en difficulté sc
 * [Design system](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Design-System)
 * [Composants](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Composants)
 * Pages de l'application :
-  * [Accueil](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-accueil)
   * [Connection](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-connection)
   * [Création de compte](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-cr%C3%A9ation-de-compte)
   * [Récupération de mot de passe](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-r%C3%A9cup%C3%A9tation-de-mot-de-passe)
-  * [Dashboard](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-dashboard)
   * [Paramètres](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-param%C3%A8tres)
+  * [Tableau de bord](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-dashboard)
   * [Taches](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-t%C3%A2ches)
   * [Événements](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-%C3%A9v%C3%A9nements)
   * [Messagerie](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-messagerie)
-  * [Politique de confidentialité](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-politique-de-confidentialit%C3%A9)
-  * [Conditions d'utilisation](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-condition-d'utilisation)
-  * [Erreur 404](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-erreur-404)
-  * [Erreur 500](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki/Page-erreur-500)
 
 ### Liens utiles
 
