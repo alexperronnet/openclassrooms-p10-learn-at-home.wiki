@@ -37,7 +37,7 @@ Learn@Home est une association qui met en relation des enfants en difficulté sc
 
 ## Organisation du projet
 
-![image](https://user-images.githubusercontent.com/59840413/202966722-946f45c4-5077-49d3-af85-2e925a0d6bc0.png)
+![image](https://user-images.githubusercontent.com/59840413/206169881-a4e30a82-7982-4672-ad6f-a17b36cc1e80.png)
 
 ## Stack technique
 
