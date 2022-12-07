@@ -39,6 +39,8 @@ Learn@Home est une association qui met en relation des enfants en difficulté sc
 
 ![image](https://user-images.githubusercontent.com/59840413/206169881-a4e30a82-7982-4672-ad6f-a17b36cc1e80.png)
 
+Les utilisateur non enregistrés n'ont pas accès à l'application au delà de la page de connexion et d'inscription.
+
 ## Stack technique
 
 Une dicussion doit avoir lieu avec le client pour connaitre son budget et ses exigences en matière de fiabilité / maintenabilité afin de mieux orienter la stack technique. Néanmoins, voici une première proposition que je pourrais recommander pour ce type de projet.
