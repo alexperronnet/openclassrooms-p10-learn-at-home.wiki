@@ -2,7 +2,7 @@
 
 > Pour ce projet 10 de la formation OpenClassrooms "Développeur d'application - JavaScript React", je dois me mettre dans la peau du chef de projet et définir les besoins d'une application
 
-Learn@Home est une association qui met en relation des enfants en difficulté scolaire et des bénévoles, en ligne.
+Learn@Home est une association qui met en relation des enfants en difficulté scolaire et des enseignants bénévoles.
 
 À partir des besoins du clients définis lors d'une première réunion, j'ai créé une [Documentation GitHub](https://github.com/alexperronnet/openclassrooms-p10-learn-at-home/wiki) contenant pour chaque page de l'application :
 
