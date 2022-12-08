@@ -60,7 +60,6 @@ Permettre aux utilisateurs (étudiants ou enseignants) d'avoir un aperçu global
 
 > Étant sur mon tableau de bord, je peux accéder à mes paramètres en cliquant les la roue crantée en haut à droite, juste à côté de ma photo de profil
 
-
 ## Diagramme cas d'usage
 
 ![image](https://user-images.githubusercontent.com/59840413/206409200-b183be35-543a-4bda-803d-e538775d87ad.png)
