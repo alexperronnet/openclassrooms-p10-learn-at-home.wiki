@@ -54,6 +54,20 @@ Permettre aux utilisateurs (étudiants ou enseignants) de communiquer entre eux,
 
 > Étant sur la page de messagerie, quand je clique sur l'icône représentant une poubelle en rouge à droite du nom du contact et que je confirme alors la conversation disparait
 
+***
+
+#### En tant qu'utilisateur, je veux pouvoir acceder à toutes les pages de l'application
+
+> Étant sur mon tableau de bord, je peux acceder à toutes les pages en cliquant sur les différents liens de navigations
+
+#### En tant qu'utilisateur, je veux pouvoir me déconnecter
+
+> Étant sur mon tableau de bord, je peux me déconnecter en cliquant sur le bouton "Se déconnecter" tout en bas de la Sidebar
+
+#### En tant qu'utilisateur, je veux pouvoir accéder à mes paramètres
+
+> Étant sur mon tableau de bord, je peux accéder à mes paramètres en cliquant les la roue crantée en haut à droite, juste à côté de ma photo de profil
+
 ## Diagramme cas d'usage
 
 ![image](https://user-images.githubusercontent.com/59840413/206538542-77341a58-e050-4e66-a299-588ec404d1c9.png)
