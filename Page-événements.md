@@ -47,7 +47,7 @@
 
 > Étant sur mon tableau de bord, je peux acceder à toutes les pages en cliquant sur les différents liens de navigations
 
-#### En tant qqu'utilisateur, je veux pouvoir me déconnecter
+#### En tant qu'utilisateur, je veux pouvoir me déconnecter
 
 > Étant sur mon tableau de bord, je peux me déconnecter en cliquant sur le bouton "Se déconnecter" tout en bas de la Sidebar
 
