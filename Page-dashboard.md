@@ -1,12 +1,14 @@
-## Vues
+## Informations
+
+### Vues
 
 ![image](https://user-images.githubusercontent.com/59840413/206398294-3c1a5773-0786-458a-b30b-e98b42026e42.png)
 
-## Objectifs
+### Objectifs
 
 Permettre aux utilisateurs (étudiants ou enseignants) d'avoir un aperçu global vers toutes les fonctionnalités de l'application : des prochaines tâches, des prochains événements, des messages non lus...
 
-## Composants à développer :
+### Composants à développer :
 
 - Header
 - Sidebar
