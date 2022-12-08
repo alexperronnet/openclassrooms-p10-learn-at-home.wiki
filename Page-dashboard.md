@@ -63,4 +63,4 @@ Permettre aux utilisateurs (étudiants ou enseignants) d'avoir un aperçu global
 
 ## Diagramme cas d'usage
 
-![image](https://user-images.githubusercontent.com/59840413/206406060-95d499f3-971f-4904-b7a6-ac1ed98037ed.png)
+![image](https://user-images.githubusercontent.com/59840413/206409200-b183be35-543a-4bda-803d-e538775d87ad.png)
