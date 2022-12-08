@@ -42,21 +42,21 @@ Permettre aux utilisateurs (étudiants ou enseignants) d'avoir un aperçu global
 
 > Étant sur mon tableau de bord, lorsque je clique sur le bouton "Calendrier" au niveau de la Sidebar ou sur le bouton "Voir plus" en dessous de la section "Prochains événements" alors je suis redirigé vers la page "Calendrier" avec tous les événements auxquels je participe
 
-#### En tant qu'étudiant ou enseignant, je veux pouvoir connaître combien j'ai de messages non lus
+#### En tant qu'utilisateur, je veux pouvoir connaître combien j'ai de messages non lus
 
 > Étant sur mon tableau de bord, alors le nombre de messages non lus apparais dans une alerte en dessous du header ou dans une bulle informative en haut à droite su bouton "Messagerie" au niveau de la Sidebar
 
 ***
 
-#### En tant qu'étudiant ou enseignant, je veux pouvoir acceder à toutes les pages de l'application
+#### En tant qu'utilisateur, je veux pouvoir acceder à toutes les pages de l'application
 
 > Étant sur mon tableau de bord, je peux acceder à toutes les pages en cliquant sur les différents liens de navigations
 
-#### En tant qu'étudiant ou enseignant, je veux pouvoir me déconnecter
+#### En tant qqu'utilisateur, je veux pouvoir me déconnecter
 
 > Étant sur mon tableau de bord, je peux me déconnecter en cliquant sur le bouton "Se déconnecter" tout en bas de la Sidebar
 
-#### En tant qu'étudiant ou enseignant, je veux pouvoir accéder à mes paramètres
+#### En tant qu'utilisateur, je veux pouvoir accéder à mes paramètres
 
 > Étant sur mon tableau de bord, je peux accéder à mes paramètres en cliquant les la roue crantée en haut à droite, juste à côté de ma photo de profil
 
