@@ -45,6 +45,20 @@ Permettre aux utilisateurs d'avoir accès à l'ensemble de leurs tâches. Permet
 
 > Étant sur la pages des tâches, quand je clique sur l'icône correspondant à une poubelle rouge en haut à droite de la carte et que je confirme, alors la tâche est supprimé
 
+***
+
+#### En tant qu'utilisateur, je veux pouvoir acceder à toutes les pages de l'application
+
+> Étant sur mon tableau de bord, je peux acceder à toutes les pages en cliquant sur les différents liens de navigations
+
+#### En tant qu'utilisateur, je veux pouvoir me déconnecter
+
+> Étant sur mon tableau de bord, je peux me déconnecter en cliquant sur le bouton "Se déconnecter" tout en bas de la Sidebar
+
+#### En tant qu'utilisateur, je veux pouvoir accéder à mes paramètres
+
+> Étant sur mon tableau de bord, je peux accéder à mes paramètres en cliquant les la roue crantée en haut à droite, juste à côté de ma photo de profil
+
 ## Diagramme cas d'usage
 
 ![image](https://user-images.githubusercontent.com/59840413/206546998-89a58d60-41d4-4ed7-805a-7ef8e26d328b.png)
