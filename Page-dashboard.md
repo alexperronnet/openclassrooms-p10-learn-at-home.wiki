@@ -1,4 +1,4 @@
-## Vue
+## Vues
 
 ![image](https://user-images.githubusercontent.com/59840413/206398294-3c1a5773-0786-458a-b30b-e98b42026e42.png)
 
