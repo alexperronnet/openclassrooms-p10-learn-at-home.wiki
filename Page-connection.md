@@ -10,7 +10,6 @@ Permettre aux utilisateurs (étudiants ou enseignants) de se connecter à leur e
 
 ### Questions au client
 
-* Les inscriptions sont-elles ouvertes ou fermées (via invitation) ?
 * Faut-il séparer les connexions en fonction des deux types de profils (étudiants et enseignants) ?
 * Faut-il privilégier la connexion avec l'identifiant ou l'adresse électronique ou les deux ?
 
