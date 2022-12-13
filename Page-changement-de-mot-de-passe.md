@@ -21,4 +21,4 @@ Permettre aux utilisateurs (étudiants ou enseignants) de modifier leur mot de p
 
 ## Diagramme cas d'usage
 
-![image](https://user-images.githubusercontent.com/59840413/207412326-7b9deef3-b997-4bf7-9597-bbd7ed6a147f.png)
+![image](https://user-images.githubusercontent.com/59840413/207418232-22959594-e402-403a-b645-4d0ee87075b0.png)
