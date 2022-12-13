@@ -30,7 +30,7 @@ Permettre aux utilisateurs (étudiants ou enseignants) de se connecter à leur e
 
 #### En tant qu'utilisateur, je veux pouvoir accéder à la page de récupération de mot de passe
 
-> Étant sur la pafge de connexion, si je ne me souviens plus de mon mot de passe je peux accéder au formulaire de récupération en cliquant sur le lien "Mot de passe oublié ?" en bas à droite de l'input "Mot de passe"
+> Étant sur la page de connexion, si je ne me souviens plus de mon mot de passe je peux accéder au formulaire de récupération en cliquant sur le lien "Mot de passe oublié ?" en bas à droite de l'input "Mot de passe"
 
 ## Diagramme cas d'usage
 
