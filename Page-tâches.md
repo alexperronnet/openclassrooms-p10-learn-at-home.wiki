@@ -61,4 +61,4 @@ Permettre aux utilisateurs d'avoir accès à l'ensemble de leurs tâches. Permet
 
 ## Diagramme cas d'usage
 
-![image](https://user-images.githubusercontent.com/59840413/207416099-d9667064-6d33-4560-a9cf-f240da7e53ca.png)
+![image](https://user-images.githubusercontent.com/59840413/207416182-0cd65ec9-cf25-4662-bafa-45ed17f55d37.png)
