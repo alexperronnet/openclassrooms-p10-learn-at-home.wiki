@@ -25,4 +25,4 @@ Permettre aux utilisateurs (étudiants ou enseignants) de recevoir un e-mail con
 
 ## Diagramme cas d'usage
 
-![image](https://user-images.githubusercontent.com/59840413/207418158-22924f39-4db8-48f5-bb1e-0fda04fb5bb2.png)
+![image](https://user-images.githubusercontent.com/59840413/207986789-9f68786f-fa7e-4ec8-9d18-be32c12c4c3f.png)
