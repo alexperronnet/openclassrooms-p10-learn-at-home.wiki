@@ -42,3 +42,7 @@
 #### En tant qu'utilisateur, je veux pouvoir me déconnecter
 
 > Étant sur mon tableau de bord, je peux me déconnecter en cliquant sur le bouton "Se déconnecter" tout en bas de la Sidebar
+
+## Diagramme cas d'usage
+
+![image](https://user-images.githubusercontent.com/59840413/207986738-380595e9-ae20-4275-9130-a32c67261103.png)
