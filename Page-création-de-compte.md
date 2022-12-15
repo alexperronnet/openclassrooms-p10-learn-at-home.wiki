@@ -35,4 +35,4 @@ Permettre aux utilisateurs (étudiants ou enseignants) de s'inscrire sur la plat
 
 ## Diagramme cas d'usage
 
-![image](https://user-images.githubusercontent.com/59840413/207418023-798e8b9e-83c4-4579-b6a2-43fe9071ffbd.png)
+![image](https://user-images.githubusercontent.com/59840413/207986615-0bc4d93d-5d7b-4db0-98b2-535d78e5ffbf.png)
