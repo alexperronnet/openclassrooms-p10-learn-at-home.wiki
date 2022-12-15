@@ -34,4 +34,4 @@ Permettre aux utilisateurs (étudiants ou enseignants) de se connecter à leur e
 
 ## Diagramme cas d'usage
 
-![image](https://user-images.githubusercontent.com/59840413/207418108-3bbcbd12-cc03-427f-9c0b-29c438b1e049.png)
+![image](https://user-images.githubusercontent.com/59840413/207986589-7b216aa5-b9fe-4857-a56c-6ace60bd1d16.png)
