@@ -70,4 +70,4 @@ Permettre aux utilisateurs (étudiants ou enseignants) de communiquer entre eux,
 
 ## Diagramme cas d'usage
 
-![image](https://user-images.githubusercontent.com/59840413/207420729-9478657d-81e9-4eef-a11a-91a11c2f30df.png)
+![image](https://user-images.githubusercontent.com/59840413/207986710-a10f93d7-6e9d-4f94-b68b-e6d14762a753.png)
