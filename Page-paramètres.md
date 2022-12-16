@@ -21,27 +21,25 @@
 
 ## User stories
 
-#### En tant qu'utilisateur, je veux pouvoir modifier mon identifiant
+1. En tant qu'utilisateur, je souhaite pouvoir modifier mon avatar en cliquant sur le bouton correspondant afin de personnaliser mon profil.
 
-> Je suis sur la page des paramètres, quand je remplis l'input "Identifiant" et que je clique sur "Sauvegarder" alors mon identifiant est modifier
+2. En tant qu'utilisateur, je souhaite pouvoir supprimer mon avatar en cliquant sur le bouton correspondant afin de remettre mon profil par défaut.
 
-#### En tant qu'utilisateur, je veux pouvoir modifier mon adresse électronique
+3. En tant qu'utilisateur, je souhaite pouvoir modifier mon identifiant en remplissant le formulaire correspondant et en cliquant sur le bouton de sauvegarde afin de mettre à jour mon nom d'utilisateur.
 
-> Je suis sur la page des paramètres, quand je remplis l'input "Adresse électronique" et que je clique sur "Sauvegarder" alors mon adresse électronique est modifier
+4. En tant qu'utilisateur, je souhaite pouvoir modifier mon adresse mail en remplissant le formulaire correspondant et en cliquant sur le bouton de sauvegarde afin de mettre à jour mon adresse de contact.
 
-#### En tant qu'utilisateur, je veux pouvoir modifier mon mot de passe
+5. En tant qu'utilisateur, je souhaite pouvoir modifier mon mot de passe en remplissant les champs correspondants et en cliquant sur le bouton de sauvegarde afin de mettre à jour ma sécurité d'accès.
 
-> Je suis sur la page des paramètres, quand je remplis l'input "Ancien mot de passe" et l'input "Nouveau mot de passe" et que je clique sur "Sauvegarder" alors mon mot de passe est modidifier
+6. En tant qu'utilisateur, je souhaite pouvoir accéder à mon tableau de bord depuis la sidebar afin de voir un aperçu de mes activités récentes.
 
-***
+7. En tant qu'utilisateur, je souhaite pouvoir accéder à mes tâches depuis la sidebar afin de voir et de gérer les tâches à accomplir.
 
-#### En tant qu'utilisateur, je veux pouvoir acceder à toutes les pages de l'application
+8. En tant qu'utilisateur, je souhaite pouvoir accéder à mon calendrier depuis la sidebar afin de voir et de planifier mes rendez-vous et événements.
 
-> Étant sur mon tableau de bord, je peux acceder à toutes les pages en cliquant sur les différents liens de navigations
+9. En tant qu'utilisateur, je souhaite pouvoir accéder à ma messagerie depuis la sidebar afin de communiquer avec d'autres utilisateurs.
 
-#### En tant qu'utilisateur, je veux pouvoir me déconnecter
-
-> Étant sur mon tableau de bord, je peux me déconnecter en cliquant sur le bouton "Se déconnecter" tout en bas de la Sidebar
+10. En tant qu'utilisateur, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge correspondant afin de terminer ma session de travail.
 
 ## Diagramme cas d'usage
 
