@@ -30,43 +30,27 @@ Permettre aux utilisateurs (étudiants ou enseignants) de communiquer entre eux,
 
 ## User stories
 
-#### En tant qu'utilisateur, je veux voir la liste de mes contacts
+1. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir la liste de mes contacts avec leurs noms et leurs derniers messages, afin de pouvoir communiquer avec eux.
 
-> Étant sur la page de messagerie, alors tous mes contacts s'affichent en liste en haut juste en dessous du titre "Messages"
+2. En tant qu'enseignant ou étudiant, je souhaite pouvoir cliquer sur un contact pour accéder à la conversation avec ce dernier, afin de lire et envoyer des messages.
 
-#### En tant qu'utilisateur, je veux ouvrir une conversation
+3. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir les notifications de lecture des messages, afin de savoir si mes messages ont été lus par mon correspondant.
 
-> Étant sur la page de messagerie, quand je clique sur un des contact, alors la conversation s'ouvre avec l'historique des messages
+4. En tant qu'enseignant ou étudiant, je souhaite pouvoir envoyer des messages en tapant du texte dans un champ et en appuyant sur la touche entrée ou en cliquant sur un bouton, afin de communiquer facilement avec mes contacts.
 
-#### En tant qu'utilisateur, je veux envoyer un message
+5. En tant qu'enseignant ou étudiant, je souhaite pouvoir utiliser une liste d'emojis pour enrichir mes conversations, afin de communiquer de manière plus expressive.
 
-> Étant dans une versation, quand je remplis le champs et que je clique sur le bouton d'envoi à droite de l'input, alors le message d'envoie et s'ajoute à l'historique des messages
+6. En tant qu'enseignant ou étudiant, je souhaite pouvoir ajouter de nouveaux contacts en remplissant un formulaire et en cliquant sur un bouton, afin de pouvoir échanger avec de nouvelles personnes.
 
-#### En tant qu'utilisateur, je veux pouvoir ouvrir la modale d'ajout de contact
+7. En tant qu'enseignant ou étudiant, je souhaite pouvoir supprimer des contacts en cliquant sur une icône de corbeille et en confirmant la suppression dans une boîte de dialogue, afin de gérer ma liste de contacts.
 
-> Étant sur la page de messagerie, quand je clique sur le bouton "Nouveau contact" en haut à droite du titre "Messages" alors une modale s'ouvre
+8. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon tableau de bord depuis la sidebar afin de voir un aperçu de mes activités récentes.
 
-#### En tant qu'utilisateur, je veux pouvoir ajouter un nouveau contact
+9. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mes tâches depuis la sidebar afin de voir et de gérer les tâches à accomplir.
 
-> Étant sur la modale d'ajout de contact, quand je remplis correctement les champs et que je clique sur le bouton "Envoyer l'invitation" alors ... [Définir le comportement avec le client]
+10. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon calendrier depuis la sidebar afin de voir et de planifier mes rendez-vous et événements.
 
-#### En tant qu'utilisateur, je veux pouvoir supprimer un contact
-
-> Étant sur la page de messagerie, quand je clique sur l'icône représentant une poubelle en rouge à droite du nom du contact et que je confirme alors la conversation disparait
-
-***
-
-#### En tant qu'utilisateur, je veux pouvoir acceder à toutes les pages de l'application
-
-> Étant sur mon tableau de bord, je peux acceder à toutes les pages en cliquant sur les différents liens de navigations
-
-#### En tant qu'utilisateur, je veux pouvoir me déconnecter
-
-> Étant sur mon tableau de bord, je peux me déconnecter en cliquant sur le bouton "Se déconnecter" tout en bas de la Sidebar
-
-#### En tant qu'utilisateur, je veux pouvoir accéder à mes paramètres
-
-> Étant sur mon tableau de bord, je peux accéder à mes paramètres en cliquant les la roue crantée en haut à droite, juste à côté de ma photo de profil
+11. En tant qu'enseignant ou étudiant, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge "Se déconnecter" au niveau de la sidebar afin de terminer ma session de travail.
 
 ## Diagramme cas d'usage
 
