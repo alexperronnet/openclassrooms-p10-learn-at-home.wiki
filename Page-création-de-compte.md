@@ -21,17 +21,21 @@ Permettre aux utilisateurs (étudiants ou enseignants) de s'inscrire sur la plat
 
 ## User Stories
 
-#### En tant qu'utilisateur, je veux m'inscrire sur la plateforme
+#### 1. En tant qu'utilisateur, je souhaite choisir entre m'inscrire en tant qu'enseignant ou en tant qu'étudiant, afin de remplir le formulaire d'inscription adéquat.
 
-> Étant sur la page d'inscription, je dois m'inscrire en tant qu'étudiant ou qu'enseignant en cliquant respectivement sur le bouton radio "Étudiant" ou "Enseignant" en dessous du logo
+#### 2. En tant qu'utilisateur, je souhaite entrer mon identifiant, mon adresse mail et mon mot de passe, afin de créer mon compte.
 
-> Je dois ensuite remplir tous les champs avec mes informations et accepter les "conditions d'utilisation" en cochant la checkbox
+#### 3. En tant qu'utilisateur, je souhaite confirmer mon mot de passe, afin de m'assurer que j'ai saisi mon mot de passe correctement.
 
-> Je peux valider mon inscription en cliquant sur le bouton "Créer mon compte" en fin de formulaire
+#### 4. En tant qu'utilisateur, je souhaite accepter les conditions d'utilisation, afin de pouvoir créer mon compte.
 
-#### En tant qu'utilisateur fraichement inscrit, je veux pouvoir accéder à mon tableau de bord
+#### 5. En tant qu'utilisateur, je souhaite cliquer sur le lien "contitions d'utilisations", afin de pouvoir être redirigé vers les conditions d'utilisation.
 
-> Étant sur la page d'inscription, une fois l'inscription effectué je suis redirigé vers mon espace personnel qui vient d'être créé
+#### 6. En tant qu'utilisateur qui a déjà un compte, je souhaite cliquer sur le lien "Connectez-vous !", afin de me rendre sur la page de connexion.
+
+#### 7. En tant qu'utilisateur qui vient de créer son compte, je souhaite recevoir un email de confirmation, afin de m'assurer que mon compte a bien été créé.
+
+#### 8. En tant qu'utilisateur qui vient de créer son compte, je souhaite être redirigé vers mon nouvel espace, afin de pouvoir accéder à mes informations et mes données personnelles.
 
 ## Diagramme cas d'usage
 
