@@ -6,6 +6,8 @@
 
 ### Objectifs
 
+Permettre aux utilisateurs d'avoir accès à l'ensemble des événements à venir ou passé. Permettre aux utilisateurs de créer de nouveaux événements.
+
 ### Questions au client
 
 * Les étudiants peuvent-ils créer des événements ?
@@ -21,39 +23,29 @@
 
 ## User stories
 
-#### En tant qu'utilisateur, je veux lire mes évenements du mois
+1. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir un calendrier affichant tous les jours du mois en cours afin de voir les événements planifiés.
 
-> Étant sur la page calendrier, alors tous mes événements du mois s'affiche dans le calendrier
+2. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir une bulle d'information au niveau des jours avec des événements afin de savoir quels événements sont prévus.
 
-#### En tant qu'utilisateur, je veux voir mes événements d'un autre mois
+3. En tant qu'enseignant ou étudiant, je souhaite pouvoir changer de mois en cliquant sur les flèches de droite ou de gauche afin de voir les événements d'autres mois.
 
-> Étant sur la page calendrier, quand je l'icône représentant une flèche vers la droite ou vers la gauche, alors le calendrier affiche les événement du mois précédant ou suivant
+4. En tant qu'enseignant ou étudiant, je souhaite pouvoir créer un nouvel événement en cliquant sur le bouton correspondant et en remplissant le formulaire qui apparaît afin de planifier un nouvel événement.
 
-#### En tant qu'utilisateur, je veux acceder à la création d'évenement
+5. En tant qu'enseignant ou étudiant, je souhaite pouvoir renseigner le nom, la date et les participants de mon nouvel événement afin de bien le décrire.
 
-> Étant sur la page calendrier, quand je clique sur le bouton "Créer un nouvel événement", alors une modale s'ouvre avec un formulaire pour créer un événement et un bouton de confirmation
+6. En tant qu'enseignant ou étudiant, je souhaite pouvoir valider la création de mon nouvel événement en cliquant sur le bouton "Créer l'événement" afin de l'ajouter au calendrier à la bonne date.
 
-#### En tant qu'utilisateur, je veux créer un événement personnel
+7. En tant qu'enseignant ou étudiant, je souhaite pouvoir fermer la boîte de dialogue en cliquant sur le bouton avec la croix afin de sortir du formulaire de création d'événement sans en créer.
 
-> Étant sur la modale création d'événement, quand je remplis les champs obligatoires du formulaire et que je clique sur le bouton "Créer l'événement", alors je suis de retour sur le calendrier, et l'événement apparait à la date prévue
+8. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon tableau de bord depuis la sidebar afin de voir un aperçu de mes activités récentes.
 
-#### En tant qu'enseignant, je veux inviter des personnes à un événement
+9. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mes tâches depuis la sidebar afin de voir et de gérer mes tâches à accomplir.
 
-> Étant sur la modale création d'événement, quand je remplis les champs obligatoires du formulaire, j'ajoute les adresses mails / identifiants des étudiants à inviter dans le champ "Participants", et que je clique sur le bouton de confirmation, alors je suis de retour sur le calendrier, et l'événement apparait à la date prévue avec les invités
+10. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à ma messagerie depuis la sidebar afin de communiquer avec d'autres utilisateurs.
 
-***
+11. En tant qu'enseignant ou étudiant, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge "Se déconnecter" au niveau de la sidebar afin de terminer ma session de travail.
 
-#### En tant qu'utilisateur, je veux pouvoir acceder à toutes les pages de l'application
-
-> Étant sur mon tableau de bord, je peux acceder à toutes les pages en cliquant sur les différents liens de navigations
-
-#### En tant qu'utilisateur, je veux pouvoir me déconnecter
-
-> Étant sur mon tableau de bord, je peux me déconnecter en cliquant sur le bouton "Se déconnecter" tout en bas de la Sidebar
-
-#### En tant qu'utilisateur, je veux pouvoir accéder à mes paramètres
-
-> Étant sur mon tableau de bord, je peux accéder à mes paramètres en cliquant les la roue crantée en haut à droite, juste à côté de ma photo de profil
+12. En tant qu'enseignant ou étudiant, je souhaite pouvoir acceder à mes paramètres en cliquant sur la roue crantée afin de pouvoir modifier mes paramètres.
 
 ## Diagramme cas d'usage
 
