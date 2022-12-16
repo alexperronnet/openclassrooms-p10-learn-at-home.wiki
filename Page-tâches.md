@@ -25,39 +25,29 @@ Permettre aux utilisateurs d'avoir accès à l'ensemble de leurs tâches. Permet
 
 ## User stories
 
-#### En tant qu'utilisateur, je veux lire toutes tâches
+1. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir la liste de toutes mes tâches affichées de la plus urgente à la moins urgente afin de savoir quelles tâches sont prioritaires.
 
-> Étant sur la pages des tâches, alors toutes mes tâches s'affichents de la plus urgente à la moins urgente (deadline la plus proche) avec leur description et leur deadline
+2. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir le titre, la description, la date limite et un bouton de suppression pour chaque tâche afin de mieux comprendre et gérer mes tâches.
 
-#### En tant qu'utilisateur, je veux ouvrir le formulaire de création de tâche
+3. En tant qu'enseignant ou étudiant, je souhaite pouvoir supprimer une tâche en cliquant sur le bouton de suppression et en confirmant la suppression dans la boîte de dialogue qui apparaît afin de retirer une tâche de ma liste.
 
-> Étant sur la pages des tâches, quand je clique sur le bouton "Créer une nouvelle tâche", alors une modale s'ouvre avec le formulaire de création de tâche
+4. En tant qu'enseignant ou étudiant, je souhaite pouvoir créer une nouvelle tâche en cliquant sur le bouton correspondant et en remplissant le formulaire qui apparaît afin de planifier une nouvelle tâche.
 
-#### En tant qu'utilisateur, je veux créer une tâche pour moi
+5. En tant qu'enseignant ou étudiant, je souhaite pouvoir renseigner le nom, la date limite, les participants et les consignes pour ma nouvelle tâche afin de bien la décrire.
 
-> Étant sur modale de création de tâche, quand je remplis tous les champs correctement et que je clique sur le bouton "Créer la tâche", alors la modale se ferme et la nouvelle tâche apparait sur la page des tâches
+6. En tant qu'enseignant ou étudiant, je souhaite pouvoir valider la création de ma nouvelle tâche en cliquant sur le bouton "Créer la tâche" afin de l'ajouter à ma liste.
 
-#### En tant qu'enseignant, je veux créer une tâche pour des étudiants
+7. En tant qu'enseignant ou étudiant, je souhaite pouvoir fermer la boîte de dialogue en cliquant sur le bouton avec la croix afin de sortir du formulaire de création de tâche sans en créer.
 
-> Étant sur modale de création de tâche, quand je remplis tous les champs correctement, que j'informe l'identifiant du ou des étudiant(s) et que je clique sur le bouton "Créer la tâche", alors la modale se ferme et la nouvelle tâche apparait sur la page des tâches du ou des étudiant(s)
+8. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon tableau de bord depuis la sidebar afin de voir un aperçu de mes activités récentes.
 
-#### En tant qu'utilisateur, je veux supprimer une tâche 
+9. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon calendrier depuis la sidebar afin de voir et de planifier mes rendez-vous et événements.
 
-> Étant sur la pages des tâches, quand je clique sur l'icône correspondant à une poubelle rouge en haut à droite de la carte et que je confirme, alors la tâche est supprimé
+10. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à ma messagerie depuis la sidebar afin de communiquer avec d'autres utilisateurs.
 
-***
+111. En tant qu'enseignant ou étudiant, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge "Se déconnecter" au niveau de la sidebar afin de terminer ma session de travail.
 
-#### En tant qu'utilisateur, je veux pouvoir acceder à toutes les pages de l'application
-
-> Étant sur mon tableau de bord, je peux acceder à toutes les pages en cliquant sur les différents liens de navigations
-
-#### En tant qu'utilisateur, je veux pouvoir me déconnecter
-
-> Étant sur mon tableau de bord, je peux me déconnecter en cliquant sur le bouton "Se déconnecter" tout en bas de la Sidebar
-
-#### En tant qu'utilisateur, je veux pouvoir accéder à mes paramètres
-
-> Étant sur mon tableau de bord, je peux accéder à mes paramètres en cliquant les la roue crantée en haut à droite, juste à côté de ma photo de profil
+12. En tant qu'enseignant ou étudiant, je souhaite pouvoir acceder à mes paramètres en cliquant sur la roue crantée afin de pouvoir modifier mes paramètres.
 
 ## Diagramme cas d'usage
 
