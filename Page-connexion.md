@@ -32,8 +32,6 @@ Permettre aux utilisateurs (étudiants ou enseignants) de se connecter à leur e
 
 #### 6. En tant qu'utilisateur qui a saisi des informations incorrectes, je souhaite voir un message d'erreur m'indiquant que mon identifiant ou mon mot de passe est incorrect, afin de comprendre pourquoi je ne parviens pas à me connecter.
 
-#### 7. En tant qu'utilisateur qui a des problèmes pour se connecter, je souhaite pouvoir cliquer sur un lien, afin d'obtenir de l'aide ou de contacter le support.
-
 ## Diagramme cas d'usage
 
 ![image](https://user-images.githubusercontent.com/59840413/207986589-7b216aa5-b9fe-4857-a56c-6ace60bd1d16.png)
