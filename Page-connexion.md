@@ -20,19 +20,19 @@ Permettre aux utilisateurs (étudiants ou enseignants) de se connecter à leur e
 
 ## User Stories
 
-1. En tant qu'enseignant ou étudiant, je veux pouvoir me connecter à mon compte en entrant mon identifiant et mon mot de passe afin de pouvoir accéder à mon espace personnel.
+#### 1. En tant qu'utilisateur, je souhaite entrer mon identifiant et mon mot de passe, afin de me connecter à mon compte.
 
-2. En tant qu'enseignant ou étudiant, je veux pouvoir cocher la case "se souvenir de moi" pour que le site se souvienne de moi et que je n'ai pas à entrer mon identifiant et mon mot de passe à chaque fois que je veux me connecter.
+#### 2. En tant qu'utilisateur, je souhaite cocher la case "se souvenir de moi", afin que mon navigateur se souvienne de mes identifiants et que je n'ai pas à les saisir à chaque connexion.
 
-3. En tant qu'enseignant ou étudiant, je veux pouvoir créer un compte si je n'en ai pas déjà un en cliquant sur le lien "créer un compte" afin de pouvoir accéder à des fonctionnalités du site.
+#### 3. En tant qu'utilisateur, je souhaite cliquer sur le bouton "valider", afin de me connecter à mon compte.
 
-4. En tant qu'enseignant ou étudiant, je veux pouvoir réinitialiser mon mot de passe si je l'ai oublié en cliquant sur le lien "mot de passe oublié" afin de pouvoir me connecter à nouveau.
+#### 4. En tant qu'utilisateur qui n'a pas de compte, je souhaite cliquer sur le lien "s'inscrire", afin de créer un compte.
 
-5. En tant qu'enseignant ou étudiant, je veux être averti si j'ai entré un identifiant ou un mot de passe incorrect afin de pouvoir essayer à nouveau ou réinitialiser mon mot de passe si nécessaire.
+#### 5. En tant qu'utilisateur qui a oublié son mot de passe, je souhaite cliquer sur le lien "mot de passe oublié", afin de réinitialiser mon mot de passe.
 
-6. En tant qu'enseignant ou étudiant, je veux être en mesure de voir si j'ai correctement entré mon identifiant et mon mot de passe avant de cliquer sur le bouton "se connecter" afin d'éviter les erreurs.
+#### 6. En tant qu'utilisateur qui a saisi des informations incorrectes, je souhaite voir un message d'erreur m'indiquant que mon identifiant ou mon mot de passe est incorrect, afin de comprendre pourquoi je ne parviens pas à me connecter.
 
-7. En tant qu'enseignant ou étudiant, je veux être en mesure de voir les champs du formulaire de connexion afin de savoir quoi entrer.
+#### 7. En tant qu'utilisateur qui a des problèmes pour se connecter, je souhaite pouvoir cliquer sur un lien, afin d'obtenir de l'aide ou de contacter le support.
 
 ## Diagramme cas d'usage
 
