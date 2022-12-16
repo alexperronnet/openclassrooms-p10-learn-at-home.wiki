@@ -18,47 +18,27 @@ Permettre aux utilisateurs (étudiants ou enseignants) d'avoir un aperçu global
 
 ## User Stories
 
-#### En tant qu'étudiant, je veux pouvoir lire mes prochaines tâches à réaliser
+1. En tant qu'utilisateur, je souhaite pouvoir voir une notification m'indiquant le nombre de messages non lus afin de savoir si j'ai des messages à lire.
 
-> Étant sur mon tableau de bord mes prochaines tâches apparaissent dans la section "Mes tâches" au centre à gauche
+2. En tant qu'utilisateur, je souhaite pouvoir fermer la notification en cliquant sur la croix afin de ne plus la voir.
 
-#### En tant qu'étudiant, je veux pouvoir acceder à toutes les tâches à réaliser
+3. En tant qu'utilisateur, je souhaite pouvoir voir une liste de mes tâches à accomplir afin de savoir quoi faire.
 
-> Étant sur mon tableau de bord, lorsque je clique sur le bouton "Tâches" au niveau de la Sidebar ou sur le bouton "Voir plus" en dessous de la section "Mes tâches" alors je suis redirigé vers la page "Mes tâches" avec toutes les tâches à réaliser
+4. En tant qu'utilisateur, je souhaite pouvoir voir le titre, la description et un bouton de suppression pour chaque tâche afin de mieux comprendre et gérer mes tâches.
 
-#### En tant qu'enseignant, je veux pouvoir lire les tâches que j'ai assignées qui se terminent prochainement
+5. En tant qu'utilisateur, je souhaite pouvoir supprimer une tâche en cliquant sur le bouton de suppression et en confirmant la suppression dans la boîte de dialogue qui apparaît afin de retirer une tâche de ma liste.
 
-> Étant sur mon tableau de bord les prochaines tâches apparaissent dans la section "Mes tâches" au centre à gauche
+6. En tant qu'utilisateur, je souhaite pouvoir voir une liste de mes prochains événements afin de savoir ce qui se passe bientôt.
 
-#### En tant qu'enseignant, je veux pouvoir acceder à toutes les tâches que j'ai assignées
+7. En tant qu'utilisateur, je souhaite pouvoir accéder à mes tâches depuis la sidebar afin de voir et de gérer mes tâches à accomplir.
 
-> Étant sur mon tableau de bord, lorsque je clique sur le bouton "Tâches" au niveau de la Sidebar ou sur le bouton "Voir plus" en dessous de la section "Mes tâches" alors je suis redirigé vers la pages "Mes tâches" avec toutes les tâches que j'ai assignées
+8. En tant qu'utilisateur, je souhaite pouvoir accéder à mon calendrier depuis la sidebar afin de voir et de planifier mes rendez-vous et événements.
 
-#### En tant qu'étudiant ou enseignant, je veux pouvoir lire mes prochains événements
+9. En tant qu'utilisateur, je souhaite pouvoir accéder à ma messagerie depuis la sidebar afin de communiquer avec d'autres utilisateurs.
 
-> Étant sur mon tableau de bord mes prochains événements apparaissent dans la section "Prochains "Prochain événement" au centre à droite
+10. En tant qu'utilisateur, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge "Se déconnecter" au niveau de la sidebar afin de terminer ma session de travail.
 
-#### En tant qu'étudiant ou enseignant, je veux pouvoir acceder à tous mes prochains événements
-
-> Étant sur mon tableau de bord, lorsque je clique sur le bouton "Calendrier" au niveau de la Sidebar ou sur le bouton "Voir plus" en dessous de la section "Prochains événements" alors je suis redirigé vers la page "Calendrier" avec tous les événements auxquels je participe
-
-#### En tant qu'utilisateur, je veux pouvoir connaître combien j'ai de messages non lus
-
-> Étant sur mon tableau de bord, alors le nombre de messages non lus apparais dans une alerte en dessous du header ou dans une bulle informative en haut à droite su bouton "Messagerie" au niveau de la Sidebar
-
-***
-
-#### En tant qu'utilisateur, je veux pouvoir acceder à toutes les pages de l'application
-
-> Étant sur mon tableau de bord, je peux acceder à toutes les pages en cliquant sur les différents liens de navigations
-
-#### En tant qu'utilisateur, je veux pouvoir me déconnecter
-
-> Étant sur mon tableau de bord, je peux me déconnecter en cliquant sur le bouton "Se déconnecter" tout en bas de la Sidebar
-
-#### En tant qu'utilisateur, je veux pouvoir accéder à mes paramètres
-
-> Étant sur mon tableau de bord, je peux accéder à mes paramètres en cliquant les la roue crantée en haut à droite, juste à côté de ma photo de profil
+11. En tant qu'utilisateur, je souhaite pouvoir acceder à mes paramètres en cliquant sur la roue crantée afin de pouvoir modifier mes paramètres.
 
 ## Diagramme cas d'usage
 
