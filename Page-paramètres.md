@@ -39,7 +39,7 @@
 
 9. En tant qu'utilisateur, je souhaite pouvoir accéder à ma messagerie depuis la sidebar afin de communiquer avec d'autres utilisateurs.
 
-10. En tant qu'utilisateur, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge correspondant afin de terminer ma session de travail.
+10. En tant qu'utilisateur, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge "Se déconnecter" au niveau de la sidebar afin de terminer ma session de travail.
 
 ## Diagramme cas d'usage
 
