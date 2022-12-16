@@ -20,17 +20,19 @@ Permettre aux utilisateurs (étudiants ou enseignants) de se connecter à leur e
 
 ## User Stories
 
-#### En tant qu'utilisateur, je veux pouvoir me connecter
+1. En tant qu'enseignant ou étudiant, je veux pouvoir me connecter à mon compte en entrant mon identifiant et mon mot de passe afin de pouvoir accéder à mon espace personnel.
 
-> Étant sur la page de connexion je dois remplir le formulaire, puis cliquer sur le bouton "Se connecter" pour accéder à mon tableau de bord
+2. En tant qu'enseignant ou étudiant, je veux pouvoir cocher la case "se souvenir de moi" pour que le site se souvienne de moi et que je n'ai pas à entrer mon identifiant et mon mot de passe à chaque fois que je veux me connecter.
 
-#### En tant qu'utilisateur, je veux pouvoir accéder à la page d'inscription
+3. En tant qu'enseignant ou étudiant, je veux pouvoir créer un compte si je n'en ai pas déjà un en cliquant sur le lien "créer un compte" afin de pouvoir accéder à des fonctionnalités du site.
 
-> Étant sur la page de connexion, si je ne suis pas encore membre je peux accéder au formulaire d'inscription en cliquant sur le lien "Inscrivez-vous !" juste en dessous du bouton "Se connecter"
+4. En tant qu'enseignant ou étudiant, je veux pouvoir réinitialiser mon mot de passe si je l'ai oublié en cliquant sur le lien "mot de passe oublié" afin de pouvoir me connecter à nouveau.
 
-#### En tant qu'utilisateur, je veux pouvoir accéder à la page de récupération de mot de passe
+5. En tant qu'enseignant ou étudiant, je veux être averti si j'ai entré un identifiant ou un mot de passe incorrect afin de pouvoir essayer à nouveau ou réinitialiser mon mot de passe si nécessaire.
 
-> Étant sur la page de connexion, si je ne me souviens plus de mon mot de passe je peux accéder au formulaire de récupération en cliquant sur le lien "Mot de passe oublié ?" en bas à droite de l'input "Mot de passe"
+6. En tant qu'enseignant ou étudiant, je veux être en mesure de voir si j'ai correctement entré mon identifiant et mon mot de passe avant de cliquer sur le bouton "se connecter" afin d'éviter les erreurs.
+
+7. En tant qu'enseignant ou étudiant, je veux être en mesure de voir les champs du formulaire de connexion afin de savoir quoi entrer.
 
 ## Diagramme cas d'usage
 
