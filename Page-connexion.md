@@ -24,7 +24,7 @@ Permettre aux utilisateurs (étudiants ou enseignants) de se connecter à leur e
 
 #### 2. En tant qu'utilisateur, je souhaite cocher la case "se souvenir de moi", afin que mon navigateur se souvienne de mes identifiants et que je n'ai pas à les saisir à chaque connexion.
 
-#### 3. En tant qu'utilisateur, je souhaite cliquer sur le bouton "valider", afin de me connecter à mon compte.
+#### 3. En tant qu'utilisateur, je souhaite cliquer sur le bouton "Se connecter", afin de me connecter à mon compte.
 
 #### 4. En tant qu'utilisateur qui n'a pas de compte, je souhaite cliquer sur le lien "s'inscrire", afin de créer un compte.
 
