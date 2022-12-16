@@ -45,7 +45,7 @@ Permettre aux utilisateurs d'avoir accès à l'ensemble de leurs tâches. Permet
 
 10. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à ma messagerie depuis la sidebar afin de communiquer avec d'autres utilisateurs.
 
-111. En tant qu'enseignant ou étudiant, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge "Se déconnecter" au niveau de la sidebar afin de terminer ma session de travail.
+11. En tant qu'enseignant ou étudiant, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge "Se déconnecter" au niveau de la sidebar afin de terminer ma session de travail.
 
 12. En tant qu'enseignant ou étudiant, je souhaite pouvoir acceder à mes paramètres en cliquant sur la roue crantée afin de pouvoir modifier mes paramètres.
 
