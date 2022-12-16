@@ -21,21 +21,21 @@ Permettre aux utilisateurs (étudiants ou enseignants) de s'inscrire sur la plat
 
 ## User Stories
 
-1. En tant qu'utilisateur, je souhaite choisir entre m'inscrire en tant qu'enseignant ou en tant qu'étudiant, afin de remplir le formulaire d'inscription adéquat.
+1. En tant qu'utilisateur non inscrit, je souhaite choisir entre m'inscrire en tant qu'enseignant ou en tant qu'étudiant, afin de remplir le formulaire d'inscription adéquat.
 
-2. En tant qu'utilisateur, je souhaite entrer mon identifiant, mon adresse mail et mon mot de passe, afin de créer mon compte.
+2. En tant qu'utilisateur non inscrit, je souhaite entrer mon identifiant, mon adresse mail et mon mot de passe, afin de créer mon compte.
 
-3. En tant qu'utilisateur, je souhaite confirmer mon mot de passe, afin de m'assurer que j'ai saisi mon mot de passe correctement.
+3. En tant qu'utilisateur non inscrit, je souhaite confirmer mon mot de passe, afin de m'assurer que j'ai saisi mon mot de passe correctement.
 
-4. En tant qu'utilisateur, je souhaite accepter les conditions d'utilisation, afin de pouvoir créer mon compte.
+4. En tant qu'utilisateur non inscrit, je souhaite accepter les conditions d'utilisation, afin de pouvoir créer mon compte.
 
-5. En tant qu'utilisateur, je souhaite cliquer sur le lien "contitions d'utilisations", afin de pouvoir être redirigé vers les conditions d'utilisation.
+5. En tant qu'utilisateur non inscrit, je souhaite cliquer sur le lien "contitions d'utilisations", afin de pouvoir être redirigé vers les conditions d'utilisation.
 
-6. En tant qu'utilisateur qui a déjà un compte, je souhaite cliquer sur le lien "Connectez-vous !", afin de me rendre sur la page de connexion.
+6. En tant qu'enseignant ou étudiant qui a déjà un compte, je souhaite cliquer sur le lien "Connectez-vous !", afin de me rendre sur la page de connexion.
 
-7. En tant qu'utilisateur qui vient de créer son compte, je souhaite recevoir un email de confirmation, afin de m'assurer que mon compte a bien été créé.
+7. En tant qu'enseignant ou étudiant qui vient de créer son compte, je souhaite recevoir un email de confirmation, afin de m'assurer que mon compte a bien été créé.
 
-8. En tant qu'utilisateur qui vient de créer son compte, je souhaite être redirigé vers mon nouvel espace, afin de pouvoir accéder à mes informations et mes données personnelles.
+8. En tant qu'enseignant ou étudiant qui vient de créer son compte, je souhaite être redirigé vers mon nouvel espace, afin de pouvoir accéder à mes informations et mes données personnelles.
 
 ## Diagramme cas d'usage
 
