@@ -25,29 +25,59 @@ Permettre aux utilisateurs d'avoir accès à l'ensemble de leurs tâches. Permet
 
 ## User stories
 
-1. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir la liste de toutes mes tâches affichées de la plus urgente à la moins urgente afin de savoir quelles tâches sont prioritaires.
+#### Story #1
 
-2. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir le titre, la description, la date limite et un bouton de suppression pour chaque tâche afin de mieux comprendre et gérer mes tâches.
+**En tant qu'utilisateur, je souhaite voir la liste complète de toutes mes tâches afin de pouvoir planifier et prioriser mes tâches**
 
-3. En tant qu'enseignant ou étudiant, je souhaite pouvoir supprimer une tâche en cliquant sur le bouton de suppression et en confirmant la suppression dans la boîte de dialogue qui apparaît afin de retirer une tâche de ma liste.
+> Pour ce faire je dois consulter la liste de mes tâches
 
-4. En tant qu'enseignant ou étudiant, je souhaite pouvoir créer une nouvelle tâche en cliquant sur le bouton correspondant et en remplissant le formulaire qui apparaît afin de planifier une nouvelle tâche.
+#### Story #2
 
-5. En tant qu'enseignant ou étudiant, je souhaite pouvoir renseigner le nom, la date limite, les participants et les consignes pour ma nouvelle tâche afin de bien la décrire.
+**En tant qu'utilisateur, je souhaite pouvoir supprimer une tâche afin de me débarrasser des tâches qui ne sont plus pertinentes ou qui ont été accomplies**
 
-6. En tant qu'enseignant ou étudiant, je souhaite pouvoir valider la création de ma nouvelle tâche en cliquant sur le bouton "Créer la tâche" afin de l'ajouter à ma liste.
+> Pour ce faire je dois cliquer sur l'icône en forme de corbeille rouge au niveau de la carfte d'une tâche
 
-7. En tant qu'enseignant ou étudiant, je souhaite pouvoir fermer la boîte de dialogue en cliquant sur le bouton avec la croix afin de sortir du formulaire de création de tâche sans en créer.
+#### Story #3
 
-8. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon tableau de bord depuis la sidebar afin de voir un aperçu de mes activités récentes.
+**En tant qu'étudiant, je souhaite pouvoir créer une tâche pour moi, afin de mieux m'organiser**
 
-9. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon calendrier depuis la sidebar afin de voir et de planifier mes rendez-vous et événements.
+> Pour ce faire je dois cliquer sur le bouton "Créer une nouvelle tâche" et remplir le formulaire correctement au niveau de la boite de dialogue qui viens de s'ouvrir puis confirmer en cliquant sur "Créer la tâche"
 
-10. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à ma messagerie depuis la sidebar afin de communiquer avec d'autres utilisateurs.
+#### Story #4
 
-11. En tant qu'enseignant ou étudiant, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge "Se déconnecter" au niveau de la sidebar afin de terminer ma session de travail.
+**En tant qu'enseignant, je souhaite pouvoir créer et assigner une tâche, afin de donner des instructions à mes élèves**
 
-12. En tant qu'enseignant ou étudiant, je souhaite pouvoir acceder à mes paramètres en cliquant sur la roue crantée afin de pouvoir modifier mes paramètres.
+> Pour ce faire je dois cliquer sur le bouton "Créer une nouvelle tâche" et remplir le formulaire correctement au niveau de la boite de dialogue qui viens de s'ouvrir puis confirmer en cliquant sur "Créer la tâche"
+
+#### Story #5
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mon tableau bord, afin de voir mon activité**
+
+> Pour ce faire je dois cliquer sur le lien "Tableau de bord" au niveau de la sidebar à gauche
+
+#### Story #6
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mon calendrier, afin de savoir à quels événements je participe**
+
+> Pour ce faire je dois cliquer sur le lien "Calendrier" au niveau de la sidebar à gauche
+
+#### Story #7
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à ma messagerie, afin de consulter mes messages**
+
+> Pour ce faire je dois cliquer sur le lien "Messagerie" au niveau de la sidebar à gauche
+
+#### Story #8
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mes paramètres, afin de afin de mettre à jour mes informations**
+
+> Pour ce faire je dois cliquer sur la roue crantée situé en haut à gauche de mon avatar
+
+#### Story #9
+
+**En tant qu'utilisateur, je souhaite pouvoir me déconnecter de mon compte, afin me mettre fin à ma session**
+
+> Pour ce faire je dois cliquer sur le bouton rouge "Se déconnecter" au niveau de la sidebar à gauche tout en bas
 
 ## Diagramme cas d'usage
 
