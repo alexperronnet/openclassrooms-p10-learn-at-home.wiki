@@ -15,13 +15,11 @@ Permettre aux utilisateurs (étudiants ou enseignants) de modifier leur mot de p
 
 ## User Stories
 
-1. En tant qu'enseignant ou étudiant, je souhaite entrer mon nouveau mot de passe, afin de changer mon mot de passe.
+#### Story #1
 
-2. En tant qu'enseignant ou étudiant, je souhaite confirmer mon nouveau mot de passe, afin de m'assurer que j'ai saisi mon mot de passe correctement.
+**En tant qu'utilisateur ayant reçus un e-mail de réinitialisation de mot de passe, je souhaite modifier mon mot de passe afin de pouvoir me connecter à nouveau**
 
-3. En tant qu'enseignant ou étudiant, je souhaite cliquer sur le bouton "modifier mon mot de passe", afin de valider le changement de mon mot de passe.
-
-4. En tant qu'enseignant ou étudiant qui a saisi des informations incorrectes, je souhaite voir un message d'erreur m'indiquant que mon mot de passe et sa confirmation ne correspondent pas, afin de comprendre pourquoi je ne parviens pas à changer mon mot de passe.
+> Pour ce faire je dois choisir un nouveau mot de passe et le rentrer à nouveau pour m'assurer que je n'ai pas fait d'erreur et ensuite cliquer sur le bouton "Modifier mon mot de passe"
 
 ## Diagramme cas d'usage
 
