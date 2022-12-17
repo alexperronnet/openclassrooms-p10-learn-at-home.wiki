@@ -21,25 +21,59 @@
 
 ## User stories
 
-1. En tant qu'enseignant ou étudiant, je souhaite pouvoir modifier mon avatar en cliquant sur le bouton correspondant afin de personnaliser mon profil.
+#### Story #1
 
-2. En tant qu'enseignant ou étudiant, je souhaite pouvoir supprimer mon avatar en cliquant sur le bouton correspondant afin de remettre mon profil par défaut.
+**En tant qu'utilisateur, je souhaite pouvoir modifier mon avatar, afin de personnaliser mon profil**
 
-3. En tant qu'enseignant ou étudiant, je souhaite pouvoir modifier mon identifiant en remplissant le formulaire correspondant et en cliquant sur le bouton de sauvegarde afin de mettre à jour mon nom d'utilisateur.
+> Pour ce faire je dois cliquer sur le bouton bleu "Modifier" situé à droite de mon avatar
 
-4. En tant qu'enseignant ou étudiant, je souhaite pouvoir modifier mon adresse mail en remplissant le formulaire correspondant et en cliquant sur le bouton de sauvegarde afin de mettre à jour mon adresse de contact.
+#### Story #2
 
-5. En tant qu'enseignant ou étudiant, je souhaite pouvoir modifier mon mot de passe en remplissant les champs correspondants et en cliquant sur le bouton de sauvegarde afin de mettre à jour ma sécurité d'accès.
+**En tant qu'utilisateur, je souhaite pouvoir supprimer mon avatar, afin remettre mon profil par défault**
 
-6. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon tableau de bord depuis la sidebar afin de voir un aperçu de mes activités récentes.
+> Pour ce faire je dois cliquer sur le bouton rouge "Supprimer" situé à droite de mon avatar
 
-7. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mes tâches depuis la sidebar afin de voir et de gérer les tâches à accomplir.
+#### Story #3
 
-8. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon calendrier depuis la sidebar afin de voir et de planifier mes rendez-vous et événements.
+**En tant qu'utilisateur, je souhaite pouvoir modifier mes informations personnelles, afin d'être certain de leurs exactitude**
 
-9. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à ma messagerie depuis la sidebar afin de communiquer avec d'autres utilisateurs.
+> Pour ce faire je dois remplir les champs correspondant au niveau de la section "Informations" et cliquer respectivement sur les boutons "Sauvegarder"
 
-10. En tant qu'enseignant ou étudiant, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge "Se déconnecter" au niveau de la sidebar afin de terminer ma session de travail.
+#### Story #4
+
+**En tant qu'utilisateur, je souhaite pouvoir modifier mon mot de passe afin de renforcer la sécurité de mon compte**
+
+> Pour ce faire je dois renseigner mon ancien mot de passe et mon nouveau mot de passe au niveau de la section "Sécurité" et cliquer sur le bouton "Sauvegarder"
+
+#### Story #5
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mon tableau bord, afin de voir mon activité**
+
+> Pour ce faire je dois cliquer sur le lien "Tableau de bord" au niveau de la sidebar à gauche
+
+#### Story #6
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mes tâches, afin de savoir ce que je dois faire**
+
+> Pour ce faire je dois cliquer sur le lien "Mes tâches" au niveau de la sidebar à gauche
+
+#### Story #7
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mon calendrier, afin de savoir à quels événements je participe**
+
+> Pour ce faire je dois cliquer sur le lien "Calendrier" au niveau de la sidebar à gauche
+
+#### Story #8
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à ma messagerie, afin de consulter mes messages**
+
+> Pour ce faire je dois cliquer sur le lien "Messagerie" au niveau de la sidebar à gauche
+
+#### Story #9
+
+**En tant qu'utilisateur, je souhaite pouvoir me déconnecter de mon compte, afin me mettre fin à ma session**
+
+> Pour ce faire je dois cliquer sur le bouton rouge "Se déconnecter" au niveau de la sidebar à gauche tout en bas
 
 ## Diagramme cas d'usage
 
