@@ -19,13 +19,18 @@ Permettre aux utilisateurs (étudiants ou enseignants) de recevoir un e-mail con
 
 ## User Stories
 
-1. En tant qu'enseignant ou étudiant, je souhaite entrer mon adresse email, afin de récupérer mon mot de passe.
+#### Story #1
 
-2. En tant qu'enseignant ou étudiant, je souhaite cliquer sur le bouton "récupérer mon mot de passe", afin de déclencher l'envoi d'un email de récupération.
+**En tant qu'utilisateur ayant oublié son mot de passe, je souhaite pouvoir recevoir un lien de réinitialisation, afin de pouvoir modifier mon mot de passe**
 
-3. En tant qu'enseignant ou étudiant, je souhaite recevoir un email avec un lien de réinitialisation de mon mot de passe, afin de pouvoir réinitialiser mon mot de passe.
+> Pour ce faire, je dois renseigner mon adresse électronque et cliquer sur le lien "Récupérer mon mot de passe"
 
-4. En tant qu'enseignant ou étudiant qui a saisi une adresse email incorrecte, je souhaite voir un message d'erreur m'indiquant que mon adresse email n'est pas reconnue, afin de comprendre pourquoi je ne parviens pas à récupérer mon mot de passe.
+#### Story #2
+
+**En tant qu'utilisateur ayant reçu un email de réinitialisation de mot de passe, je souhaite accéder à la page de modification de mot de passe
+**
+
+> Pour ce faire, je dois cliquer sur le lien contenu dans l'email reçu et suivre les instructions pour définir un nouveau mot de passe
 
 ## Diagramme cas d'usage
 
