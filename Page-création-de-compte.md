@@ -21,21 +21,29 @@ Permettre aux utilisateurs (étudiants ou enseignants) de s'inscrire sur la plat
 
 ## User Stories
 
-1. En tant qu'utilisateur non inscrit, je souhaite choisir entre m'inscrire en tant qu'enseignant ou en tant qu'étudiant, afin de remplir le formulaire d'inscription adéquat.
+#### Story #1
 
-2. En tant qu'utilisateur non inscrit, je souhaite entrer mon identifiant, mon adresse mail et mon mot de passe, afin de créer mon compte.
+**En tant qu'utilisateur non inscrit, je souhaite pouvoir m'inscrire afin d'accéder aux fonctionnalitées de la plateforme**
 
-3. En tant qu'utilisateur non inscrit, je souhaite confirmer mon mot de passe, afin de m'assurer que j'ai saisi mon mot de passe correctement.
+> Pour ce faire je dois choisir entre une inscription en tant qu'enseignant ou en tant qu'étudiant, remplir tous les champs correctement, cocher la case "J'accepte les conditions d'utilisation" et cliquer sur le bouton "Créer mon compte"
 
-4. En tant qu'utilisateur non inscrit, je souhaite accepter les conditions d'utilisation, afin de pouvoir créer mon compte.
+#### Story #2
 
-5. En tant qu'utilisateur non inscrit, je souhaite cliquer sur le lien "contitions d'utilisations", afin de pouvoir être redirigé vers les conditions d'utilisation.
+**En tant qu'utilisateur nouvellement inscrit, je souhaite valider mon inscription afin d'être officielement inscrit**
 
-6. En tant qu'enseignant ou étudiant qui a déjà un compte, je souhaite cliquer sur le lien "Connectez-vous !", afin de me rendre sur la page de connexion.
+> Pour ce faire je dois cliquer sur lien de confirmation disponible dans l'e-mail reçus
 
-7. En tant qu'enseignant ou étudiant qui vient de créer son compte, je souhaite recevoir un email de confirmation, afin de m'assurer que mon compte a bien été créé.
+#### Story #3
 
-8. En tant qu'enseignant ou étudiant qui vient de créer son compte, je souhaite être redirigé vers mon nouvel espace, afin de pouvoir accéder à mes informations et mes données personnelles.
+**En tant qu'utilisateur non inscrit, je souhaite en savoir plus sur les conditions d'utilisation avant de créer mon compte afin de m'assurer que je suis en accord avec ces conditions.**
+
+> Pour ce faire, je dois cliquer sur le lien "conditions d'utilisation" et lire les informations proposées scrupuleusement.
+
+#### Story #4
+
+**En tant qu'utilisateur inscrit, je souhaite être redirigé vers la page de connexion afin d'accéder à mon espace personnel**
+
+> Pour ce faire, je dois cliquer sur le lien "Connectez-vous !"
 
 ## Diagramme cas d'usage
 
