@@ -27,8 +27,7 @@ Permettre aux utilisateurs (étudiants ou enseignants) de recevoir un e-mail con
 
 #### Story #2
 
-**En tant qu'utilisateur ayant reçu un email de réinitialisation de mot de passe, je souhaite accéder à la page de modification de mot de passe
-**
+**En tant qu'utilisateur ayant reçu un email de réinitialisation de mot de passe, je souhaite accéder à la page de modification de mot de passe**
 
 > Pour ce faire, je dois cliquer sur le lien contenu dans l'email reçu et suivre les instructions pour définir un nouveau mot de passe
 
