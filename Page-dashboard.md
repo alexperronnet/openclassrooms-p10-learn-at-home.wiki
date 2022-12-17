@@ -26,7 +26,7 @@ Permettre aux utilisateurs (étudiants ou enseignants) d'avoir un aperçu global
 
 #### Story #2
 
-**En tant qu'utilisateur, je souhaire pouvoir fermer l'alerte des messages non lus, afin de gagner de l'espace sur mon tableau de board**
+**En tant qu'utilisateur, je souhaire pouvoir fermer l'alerte des messages non lus, afin de gagner de l'espace sur mon tableau de bord**
 
 > Pour se faire je clique sur l'icône en forme de croix au niveau de l'alerte
 
