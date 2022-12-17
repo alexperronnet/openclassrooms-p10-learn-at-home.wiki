@@ -20,17 +20,47 @@ Permettre aux utilisateurs (étudiants ou enseignants) de se connecter à leur e
 
 ## User Stories
 
-1. En tant qu'enseignant ou étudiant, je souhaite entrer mon identifiant et mon mot de passe, afin de me connecter à mon compte.
+#### Story #1
 
-2. En tant qu'enseignant ou étudiant, je souhaite cocher la case "se souvenir de moi", afin que mon navigateur se souvienne de mes identifiants et que je n'ai pas à les saisir à chaque connexion.
+**En tant qu'utilisateur non connecté, je souhaite pouvoir me connecter afin d'accéder à mon espace personnel**
 
-3. En tant qu'enseignant ou étudiant, je souhaite cliquer sur le bouton "Se connecter", afin de me connecter à mon compte.
+> Pour ce faire je dois remplir correctement les champs "Identifiant" et "Mot de passe" et cliquer sur le bouton "Se connecter"
 
-4. En tant qu'utilisateur qui n'a pas de compte, je souhaite cliquer sur le lien "s'inscrire", afin de créer un compte.
+#### Story #
 
-5. En tant qu'enseignant ou étudiant qui a oublié son mot de passe, je souhaite cliquer sur le lien "mot de passe oublié", afin de réinitialiser mon mot de passe.
+****
 
-6. En tant qu'enseignant ou étudiant qui a saisi des informations incorrectes, je souhaite voir un message d'erreur m'indiquant que mon identifiant ou mon mot de passe est incorrect, afin de comprendre pourquoi je ne parviens pas à me connecter.
+>
+
+#### Story #
+
+****
+
+>
+
+#### Story #
+
+****
+
+>
+
+#### Story #
+
+****
+
+>
+
+#### Story #
+
+****
+
+>
+
+#### Story #
+
+****
+
+>
 
 ## Diagramme cas d'usage
 
