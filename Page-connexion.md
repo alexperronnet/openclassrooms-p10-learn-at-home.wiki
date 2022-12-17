@@ -22,45 +22,27 @@ Permettre aux utilisateurs (étudiants ou enseignants) de se connecter à leur e
 
 #### Story #1
 
-**En tant qu'utilisateur non connecté, je souhaite pouvoir me connecter afin d'accéder à mon espace personnel**
+**En tant qu'utilisateur inscrit, je souhaite pouvoir me connecter afin d'accéder à mon espace personnel**
 
 > Pour ce faire je dois remplir correctement les champs "Identifiant" et "Mot de passe" et cliquer sur le bouton "Se connecter"
 
-#### Story #
+#### Story #2
 
-****
+**En tant qu'utilisateur inscrit, je souhaite me connecter automatiquement lors de mes prochaines visites afin de ne pas avoir à remplir à chaque fois le formulaire**
 
->
+> Pour se faire je dois cocher la case "Se souvenir de moi" avant de valider ma connexion en cliquant sur le bouton "Se connecter"
 
-#### Story #
+#### Story #3
 
-****
+**En tant qu'utilisateur inscrit ayant oublié son mot de passe, je souhaite accéder au formulaire de réinitialisation afin de modifier mon mot de passe**
 
->
+> Pour ce faire je dois cliquer sur le lien "Mot de passe oublié ?"
 
-#### Story #
+#### Story #4
 
-****
+**En tant qu'utilisateur non inscrit, je souhaite être redirigé vers la page d'inscription afin de créer mon compte**
 
->
-
-#### Story #
-
-****
-
->
-
-#### Story #
-
-****
-
->
-
-#### Story #
-
-****
-
->
+> Pour ce faire je dois cliquer sur le lien "Inscrivez-vous !"
 
 ## Diagramme cas d'usage
 
