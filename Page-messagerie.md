@@ -30,27 +30,71 @@ Permettre aux utilisateurs (étudiants ou enseignants) de communiquer entre eux,
 
 ## User stories
 
-1. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir la liste de mes contacts avec leurs noms et leurs derniers messages, afin de pouvoir communiquer avec eux.
+#### Story #1
 
-2. En tant qu'enseignant ou étudiant, je souhaite pouvoir cliquer sur un contact pour accéder à la conversation avec ce dernier, afin de lire et envoyer des messages.
+**En tant qu'utilisateur, je souhaite voir tous mes contacts, afin de pouvoir leur envoyer un message**
 
-3. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir les notifications de lecture des messages, afin de savoir si mes messages ont été lus par mon correspondant.
+> Pour ce faire je dois consulter la listes des contacts en dessous du titre "Messages"
 
-4. En tant qu'enseignant ou étudiant, je souhaite pouvoir envoyer des messages en tapant du texte dans un champ et en appuyant sur la touche entrée ou en cliquant sur un bouton, afin de communiquer facilement avec mes contacts.
+#### Story #2
 
-5. En tant qu'enseignant ou étudiant, je souhaite pouvoir utiliser une liste d'emojis pour enrichir mes conversations, afin de communiquer de manière plus expressive.
+**En tant qu'utilisateur, je souhaite pouvoir supprimer un contact afin de mieux organiser ma messagerie**
 
-6. En tant qu'enseignant ou étudiant, je souhaite pouvoir ajouter de nouveaux contacts en remplissant un formulaire et en cliquant sur un bouton, afin de pouvoir échanger avec de nouvelles personnes.
+> Pour ce faire je dois cliquer sur l'icône en forme de corbeille rouge au niveau d'un contact et confirmer sa suppression
 
-7. En tant qu'enseignant ou étudiant, je souhaite pouvoir supprimer des contacts en cliquant sur une icône de corbeille et en confirmant la suppression dans une boîte de dialogue, afin de gérer ma liste de contacts.
+#### Story #3
 
-8. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon tableau de bord depuis la sidebar afin de voir un aperçu de mes activités récentes.
+**En tant qu'utilisateur, je souhaite pouvoir ajouter un nouveau contact, afin d'étendre mon réseau et échanger avec de nouvelles personnes**
 
-9. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mes tâches depuis la sidebar afin de voir et de gérer les tâches à accomplir.
+> Pour ce faire je dois cliquer sur le bouton "Nouveau contact", remplir les informations demandées au niveau de la boite de dialogue et cliquer sur le bouton "Envoyer l'invitation"
 
-10. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon calendrier depuis la sidebar afin de voir et de planifier mes rendez-vous et événements.
+#### Story #4
 
-11. En tant qu'enseignant ou étudiant, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge "Se déconnecter" au niveau de la sidebar afin de terminer ma session de travail.
+**En tant qu'utilisateur, je souhaite pouvoir ouvrir la conversation avec un de mes contact , afin de pouvoir échanger avec lui**
+
+> Pour ce faire je dois cliquer sur la carte d'un de mes contacts présents dans la liste
+
+#### Story #5
+
+**En tant qu'utilisateur, je souhaite pouvoir envoyer un message, afin d'alimenter une conversation**
+
+> Pour ce faire je dois écrire mon message on niveau de l'entrée prévu à cet effet et appuyer sur la touche Entrée ou cliquer sur l'icône en forme d'avion en papier
+
+#### Story #6
+
+**En tant qu'utilisateur, je souhaite pouvoir ajouter des émojis a mes messages, afin d'améliorer mon expérience de chat**
+
+> Pour ce faire je dois cliquer sur l'icône en forme de smiley et séléctionner l'emojis de mon choix
+
+#### Story #7
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mon tableau bord, afin de voir mon activité**
+
+> Pour ce faire je dois cliquer sur le lien "Tableau de bord" au niveau de la sidebar à gauche
+
+#### Story #8
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mes tâches, afin de savoir ce que je dois faire**
+
+> Pour ce faire je dois cliquer sur le lien "Mes tâches" au niveau de la sidebar à gauche
+
+#### Story #9
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mon calendrier, afin de savoir à quels événements je participe**
+
+> Pour ce faire je dois cliquer sur le lien "Calendrier" au niveau de la sidebar à gauche
+
+#### Story #10
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mes paramètres, afin de afin de mettre à jour mes informations**
+
+> Pour ce faire je dois cliquer sur la roue crantée situé en haut à gauche de mon avatar
+
+#### Story #11
+
+**En tant qu'utilisateur, je souhaite pouvoir me déconnecter de mon compte, afin me mettre fin à ma session**
+
+> Pour ce faire je dois cliquer sur le bouton rouge "Se déconnecter" au niveau de la sidebar à gauche tout en bas
 
 ## Diagramme cas d'usage
 
