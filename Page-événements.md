@@ -23,29 +23,53 @@ Permettre aux utilisateurs d'avoir accès à l'ensemble des événements à veni
 
 ## User stories
 
-1. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir un calendrier affichant tous les jours du mois en cours afin de voir les événements planifiés.
+#### Story #1
 
-2. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir une bulle d'information au niveau des jours avec des événements afin de savoir quels événements sont prévus.
+**En tant qu'utilisateur, je souhaite pouvoir voir le mes prochains événement du mois en cours, afin de mieux m'organiser**
 
-3. En tant qu'enseignant ou étudiant, je souhaite pouvoir changer de mois en cliquant sur les flèches de droite ou de gauche afin de voir les événements d'autres mois.
+> Pour ce faire je dois consulter le calendrier et vérifié si un label est présent au niveau des jours
 
-4. En tant qu'enseignant ou étudiant, je souhaite pouvoir créer un nouvel événement en cliquant sur le bouton correspondant et en remplissant le formulaire qui apparaît afin de planifier un nouvel événement.
+#### Story #2
 
-5. En tant qu'enseignant ou étudiant, je souhaite pouvoir renseigner le nom, la date et les participants de mon nouvel événement afin de bien le décrire.
+**En tant qu'utilisateur, je souhaite pouvoir naviguer entre les différents mois, afin de prendre connaissance des événements passés et futurs**
 
-6. En tant qu'enseignant ou étudiant, je souhaite pouvoir valider la création de mon nouvel événement en cliquant sur le bouton "Créer l'événement" afin de l'ajouter au calendrier à la bonne date.
+> Pour ce faire je dois cliquer sur la flèche gauche ou de droite situé au niveau du mois
 
-7. En tant qu'enseignant ou étudiant, je souhaite pouvoir fermer la boîte de dialogue en cliquant sur le bouton avec la croix afin de sortir du formulaire de création d'événement sans en créer.
+#### Story #3
 
-8. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon tableau de bord depuis la sidebar afin de voir un aperçu de mes activités récentes.
+**En tant qu'enseignant, je souhaite pouvoir créer un nouvel événement afin de planifier de nouvelles activitées avec mes étudiants**
 
-9. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mes tâches depuis la sidebar afin de voir et de gérer mes tâches à accomplir.
+> Pour ce faire je dois cliquer sur le bouton "Créer un nouvel événement" et remplir correctement tous les champs présent dans le formulaire qui se situe au niveau de la boite de dialogue qui vient d'apparaître puis cliquer sur le bouton "Créer l'événement" pour valider sa création
 
-10. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à ma messagerie depuis la sidebar afin de communiquer avec d'autres utilisateurs.
+#### Story #4
 
-11. En tant qu'enseignant ou étudiant, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge "Se déconnecter" au niveau de la sidebar afin de terminer ma session de travail.
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mon tableau bord, afin de voir mon activité**
 
-12. En tant qu'enseignant ou étudiant, je souhaite pouvoir acceder à mes paramètres en cliquant sur la roue crantée afin de pouvoir modifier mes paramètres.
+> Pour ce faire je dois cliquer sur le lien "Tableau de bord" au niveau de la sidebar à gauche
+
+#### Story #5
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mes tâches, afin de savoir ce que je dois faire**
+
+> Pour ce faire je dois cliquer sur le lien "Mes tâches" au niveau de la sidebar à gauche
+
+#### Story #6
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à ma messagerie, afin de consulter mes messages**
+
+> Pour ce faire je dois cliquer sur le lien "Messagerie" au niveau de la sidebar à gauche
+
+#### Story #7
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mes paramètres, afin de afin de mettre à jour mes informations**
+
+> Pour ce faire je dois cliquer sur la roue crantée situé en haut à gauche de mon avatar
+
+#### Story #8
+
+**En tant qu'utilisateur, je souhaite pouvoir me déconnecter de mon compte, afin me mettre fin à ma session**
+
+> Pour ce faire je dois cliquer sur le bouton rouge "Se déconnecter" au niveau de la sidebar à gauche tout en bas
 
 ## Diagramme cas d'usage
 
