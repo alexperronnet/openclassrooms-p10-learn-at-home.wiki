@@ -18,27 +18,65 @@ Permettre aux utilisateurs (étudiants ou enseignants) d'avoir un aperçu global
 
 ## User Stories
 
-1. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir une notification m'indiquant le nombre de messages non lus afin de savoir si j'ai des messages à lire.
+#### Story #1
 
-2. En tant qu'enseignant ou étudiant, je souhaite pouvoir fermer la notification en cliquant sur la croix afin de ne plus la voir.
+**En tant qu'utilisateur, je souhaite voir le nombre de message non lus, afin de pouvoir rapidement accéder à ma messagerie**
 
-3. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir une liste de mes tâches à accomplir afin de savoir quoi faire.
+> Pour ce faire je dois cliquer sur l'alerte en bleu situé en blue.
 
-4. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir le titre, la description et un bouton de suppression pour chaque tâche afin de mieux comprendre et gérer mes tâches.
+#### Story #2
 
-5. En tant qu'enseignant ou étudiant, je souhaite pouvoir supprimer une tâche en cliquant sur le bouton de suppression et en confirmant la suppression dans la boîte de dialogue qui apparaît afin de retirer une tâche de ma liste.
+**En tant qu'utilisateur, je souhaire pouvoir fermer l'alerte des messages non lus, afin de gagner de l'espace sur mon tableau de board**
 
-6. En tant qu'enseignant ou étudiant, je souhaite pouvoir voir une liste de mes prochains événements afin de savoir ce qui se passe bientôt.
+> Pour se faire je clique sur l'icône en forme de croix au niveau de l'alerte
 
-7. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mes tâches depuis la sidebar afin de voir et de gérer mes tâches à accomplir.
+#### Story #3
 
-8. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à mon calendrier depuis la sidebar afin de voir et de planifier mes rendez-vous et événements.
+**En tant qu'utilisateur, je souhaite voir la liste de mes tâches, afin de savoir ce que je dois faire**
 
-9. En tant qu'enseignant ou étudiant, je souhaite pouvoir accéder à ma messagerie depuis la sidebar afin de communiquer avec d'autres utilisateurs.
+> Pour ce faire je consulte la liste des tâches dans la colonne de gauche
 
-10. En tant qu'enseignant ou étudiant, je souhaite pouvoir me déconnecter en cliquant sur le bouton rouge "Se déconnecter" au niveau de la sidebar afin de terminer ma session de travail.
+#### Story #4
 
-11. En tant qu'enseignant ou étudiant, je souhaite pouvoir acceder à mes paramètres en cliquant sur la roue crantée afin de pouvoir modifier mes paramètres.
+**En tant qu'utilisateur, je souhaite voir la liste de mes prochains événements, afin de pouvoir m'organiser**
+
+> Pour ce faire je consulte la liste de mes prochains événements dans la colonne de droite
+
+#### Story #5
+
+**En tant qu'utilisateur, je souahite pouvoir supprimer une tâche de ma liste afin de voir uniquement les tâches qui me restent à acoomplir**
+
+> Pour ce faire je clique sur l'icône en forme de corbeille rouge au niveau de la carte d'une tâche
+
+#### Story #6
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mes tâches, afin de savoir ce que je dois faire**
+
+> Pour ce faire je dois cliquer sur le lien "Mes tâches" au niveau de la sidebar à gauche
+
+#### Story #7
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mon calendrier, afin de savoir à quels événements je participe**
+
+> Pour ce faire je dois cliquer sur le lien "Calendrier" au niveau de la sidebar à gauche
+
+#### Story #8
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à ma messagerie, afin de consulter mes messages**
+
+> Pour ce faire je dois cliquer sur le lien "Messagerie" au niveau de la sidebar à gauche
+
+#### Story #9
+
+**En tant qu'utilisateur, je souhaite pouvoir accéder à mes paramètres, afin de afin de mettre à jour mes informations**
+
+> Pour ce faire je dois cliquer sur la roue crantée situé en haut à gauche de mon avatar
+
+#### Story #10
+
+**En tant qu'utilisateur, je souhaite pouvoir me déconnecter de mon compte, afin me mettre fin à ma session**
+
+> Pour ce faire je dois cliquer sur le bouton rouge "Se déconnecter" au niveau de la sidebar à gauche tout en bas
 
 ## Diagramme cas d'usage
 
